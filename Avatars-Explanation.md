@@ -14,4 +14,4 @@ The ID of the avatar you want to favorite. MUST be exact with VRChats API.
 ***
 
 ### ThumbnailImageURL:
-The image of the avatar favorited. For storage.
+The image of the avatar favorite. For storage.
